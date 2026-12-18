@@ -12,6 +12,23 @@
 
 <br />
 
+> **Fork notice:** this is my own fork of [eliasstravik/shepherdr](https://github.com/eliasstravik/shepherdr), maintained at [blackmouse572/shepherdr](https://github.com/blackmouse572/shepherdr). It implements the [Doop "Herdr Shepherdr" design](https://doop.design/c/Mol8sVX1hy) on top of the upstream layout, so the Herdr window looks and behaves differently from upstream.
+
+<p align="center"><img src="preview.png" width="88%" alt="Screenshot: Herdr window with the spaces sidebar, the Assistant chat in the middle and the Tasks panel on the right" /></p>
+
+<p align="center"><sub>More screens from the <a href="https://doop.design/c/Mol8sVX1hy">Doop design</a> this fork implements (design frames, not live captures)</sub></p>
+
+<table align="center">
+<tr>
+<td align="center"><img src="assets/previews/task.png" width="100%" alt="Task view" /><br /><sub>Task</sub></td>
+<td align="center"><img src="assets/previews/needs-you.png" width="100%" alt="Needs you cards" /><br /><sub>Needs you</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="assets/previews/settings.png" width="100%" alt="Settings, Accounts" /><br /><sub>Settings › Accounts</sub></td>
+<td align="center"><img src="assets/previews/command-bar.png" width="100%" alt="Command bar" /><br /><sub>Command bar</sub></td>
+</tr>
+</table>
+
 ## Keep every project moving while you're away from the keyboard
 
 The Herdr app is the overview and the remote control; herdr-core is the engine. A space is a folder on a machine with its own Assistant, and each task gets its own agent on its own branch in a git worktree. Agents work outside your checkout, and it only gets main moved forward when a task merges. That's a rule agents follow, not a lock: an Assistant starts there and could still edit it. You answer the cards that need you and let the rest run, and the agents keep working in herdr-core when the window closes.
